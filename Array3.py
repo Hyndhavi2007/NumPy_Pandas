@@ -8,3 +8,5 @@ view_arr = arr.view()
 view_arr[0] =100
 print("Copied array: ",copy_arr)
 print("View array: ",view_arr)
+
+
